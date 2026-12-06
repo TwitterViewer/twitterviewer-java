@@ -2,6 +2,8 @@
 
 Java client for the [TwitterViewer](https://twitterviewer.ai) API: read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF. All access is read-only. TwitterViewer is an independent service, not the official X API.
 
+**Just want to read X in a browser?** [twitterviewer.app](https://twitterviewer.app) is the TwitterViewer web app: paste a post link or @username to read public X posts, threads, replies and profiles, no X account needed. [twitterviewer.ai](https://twitterviewer.ai) is the developer API that this SDK calls.
+
 Requires Java 11 or newer. The only dependency is Jackson (`jackson-databind`); HTTP goes through `java.net.http.HttpClient`.
 
 ## Install
@@ -12,14 +14,14 @@ Maven:
 <dependency>
   <groupId>ai.twitterviewer</groupId>
   <artifactId>twitterviewer</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("ai.twitterviewer:twitterviewer:0.1.0")
+implementation("ai.twitterviewer:twitterviewer:0.1.1")
 ```
 
 ## Quickstart
