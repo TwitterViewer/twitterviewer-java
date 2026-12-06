@@ -50,7 +50,7 @@ import java.util.stream.Collectors;
  */
 public final class TwitterViewerClient {
     /** Version of this SDK. */
-    public static final String VERSION = "0.1.1";
+    public static final String VERSION = "0.1.2";
 
     /** Environment variable holding the API key. */
     public static final String API_KEY_ENV = "TWITTERVIEWER_API_KEY";
